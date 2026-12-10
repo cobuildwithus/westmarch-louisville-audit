@@ -1,0 +1,12 @@
+{
+  "slug": "louisville-audit",
+  "nodeId": "louisville-audit",
+  "title": "Louisville spending audit",
+  "shortLabel": "Louisville audit",
+  "question": "Where does Louisville's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-louisville-audit",
+  "benchmarkToolsSha": null
+}
